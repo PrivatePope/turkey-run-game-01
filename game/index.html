@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gobble Run — Turkey Escape</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2b1a0e; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: Georgia, 'Times New Roman', serif; }
+  #wrap { position: relative; width: 1280px; max-width: 100vw; }
+  canvas { display: block; width: 100%; height: auto; background: #f6c453; border: 4px solid #7a3b12; box-sizing: border-box; }
+  #hint { color: #f3d9a4; text-align: center; font-size: 14px; padding: 6px 10px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+  <div id="hint">Move: WASD / Arrows &nbsp;•&nbsp; Jump: Space &nbsp;•&nbsp; Sprint: Shift &nbsp;•&nbsp; Hide: H near a hay bale &nbsp;•&nbsp; Click or press Enter to start &nbsp;•&nbsp; M: mute</div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
